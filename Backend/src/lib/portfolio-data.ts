@@ -137,7 +137,7 @@ export const projects: Project[] = [
     description: "Full-stack Automated Code Review Platform that analyzes source code for security vulnerabilities, bugs, code quality, and performance issues. Features include AI-powered explanations, suggested code fixes, security analysis, and PDF/JSON reports.",
     tags: ["React", "TypeScript", "TanStack Start", "Express.js", "MongoDB", "Redis", "Tailwind CSS", "Docker", "CI/CD"],
     category: "Full-Stack",
-    live: "https://review-x-u6mr.vercel.app/",
+    live: "https://review-x.vercel.app/",
   },
     {
     title: "Exam Web Design",
